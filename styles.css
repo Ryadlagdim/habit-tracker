@@ -1,0 +1,26 @@
+:root{--paper:#fdfbf4;--line:#cfe2f3;--margin:#f4a8a8;--pencil:#3b3b4f;--blue:#2f6fed;--green:#2e9e5b;--sun:#ffd966}
+*{box-sizing:border-box}
+body{margin:0;color:var(--pencil);font-family:'Segoe Print','Bradley Hand','Comic Sans MS','Chalkboard SE',cursive;background-color:var(--paper);background-image:linear-gradient(90deg,transparent 46px,var(--margin) 46px,var(--margin) 48px,transparent 48px),repeating-linear-gradient(transparent,transparent 31px,var(--line) 31px,var(--line) 32px);line-height:32px;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:18px 14px 50px 62px}
+h1{font-size:clamp(32px,8vw,52px);line-height:1.1;margin:8px 0 0}h1 em{color:var(--blue);font-style:normal;text-decoration:underline wavy var(--sun);text-underline-offset:6px}
+header p{margin:6px 0 18px}
+.note{background:#fffef8;border:2px solid var(--pencil);border-radius:6px 14px 8px 12px;padding:12px 14px;margin:0 0 18px;box-shadow:3px 4px 0 #0002;line-height:1.4}
+label{font-size:18px;display:block}
+.row{display:flex;gap:10px;margin-top:6px}
+input{flex:1;min-width:0;font:inherit;font-size:17px;padding:10px 12px;min-height:44px;border:2px solid var(--pencil);border-radius:8px;background:#fff;color:var(--pencil)}
+button{font:inherit;cursor:pointer}
+button[type=submit]{font-size:17px;padding:10px 20px;min-height:44px;background:var(--sun);border:2px solid var(--pencil);border-radius:8px}
+input:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.err{color:#b3261e;margin:6px 0 0}
+.habit{transform:rotate(var(--tilt,0deg))}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+h2{font-size:21px;margin:0;flex:1 1 140px;overflow-wrap:anywhere}
+.streak{font-size:14px;color:var(--green)}
+.icon{font-size:14px;min-height:40px;padding:4px 10px;background:transparent;border:2px dashed var(--pencil);border-radius:8px}.icon.danger{color:#b3261e;border-color:#b3261e}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
+.day{min-height:0;min-width:0;padding:0;font-size:18px;border:2px solid var(--pencil);border-radius:50%;aspect-ratio:1;max-width:56px;width:100%;justify-self:center;background:#fff;color:var(--pencil)}
+.day[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.empty{text-align:center}.link{background:none;border:0;color:#b3261e;text-decoration:underline;min-height:44px;font-size:15px}
+footer{text-align:center}
+@media(max-width:480px){main{padding-left:56px;padding-right:10px}.row{flex-wrap:wrap}button[type=submit]{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

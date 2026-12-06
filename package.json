@@ -1,0 +1,1 @@
+{"name":"habit-tracker","version":"1.0.0","description":"A hand-drawn habit tracker. Static, no dependencies.","scripts":{"test":"node tests/habits.test.js"},"license":"MIT"}
